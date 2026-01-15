@@ -1,6 +1,4 @@
-
 local Library = {}
-Library.__index = Library
 
 function Library:Init()
     if game.Players.LocalPlayer:FindFirstChild("PlayerGui") then
